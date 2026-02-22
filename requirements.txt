@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-pinecone
+langchain-community
+langchain-text-splitters
+pinecone
+bs4
+python-dotenv
+pyreadline3
